@@ -1,0 +1,47 @@
+# Python
+
+__pycache__/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+
+
+# Virtual Environment
+
+venv/
+
+.venv/
+
+
+
+# Environment variables
+
+.env
+
+
+
+# Streamlit
+
+.streamlit/
+
+
+
+# IDE files
+
+.vscode/
+
+.idea/
+
+
+
+# Our project-specific data (we don't want to upload large data files)
+
+data/temp_uploads/
+
+data/outputs/
+
+data/vector_store/
