@@ -1,4 +1,3 @@
-简介由AI生成：
 这是一个为B2B垂直领域（以净水材料行业为例）设计的AI销售智能应用。本项目旨在利用大语言模型（LLM）、RAG及AI Agent技术，赋能销售团队，实现从“线索发现”到“策略生成”的智能化闭环。
 
 ## ✨核心功能
@@ -15,4 +14,4 @@
 * **核心技术**: RAG, AI Agent, Prompt Engineering
 
 ## 🔗 在线体验
-*您可以在这里访问部署好的应用：[这里粘贴您最终部署好的Streamlit应用链接]*
+*您可以在这里访问部署好的应用：https://3w3ys4anefmfqgagzx2nur.streamlit.app/
